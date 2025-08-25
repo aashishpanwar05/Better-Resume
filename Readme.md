@@ -1,4 +1,8 @@
 # 🗃️ Better Resume
+## 🔗 Live Demo  
+
+Check out the live version of **Better Resume** here:  
+👉 [Resume Score Live](https://resume-score-iota.vercel.app/)  
 
 **Better Resume** is an AI-powered web application designed to help job seekers optimize their resumes. By analyzing resumes against specific job descriptions, it provides an ATS (Applicant Tracking System) compatibility score and actionable suggestions for improvement. The application leverages the Google Gemini API for advanced natural language processing. 
 
